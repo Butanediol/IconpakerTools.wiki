@@ -1,0 +1,9 @@
+# IconpakerTools 使用说明
+
+`2018-03-29`  
+
+注意：这个工具还在制作阶段，经常会被修改，因此Wiki的内容会经常过时，我会将Wiki的更新日期注明，请留意。
+
+## 下载
+
+你可以直接下载源码，也可以在[Release页面](https://github.com/TucaoNico/IconpakerTools/releases)下载推荐的版本。
