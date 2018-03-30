@@ -11,13 +11,13 @@
 ### 源码下载
 
 1. 点击 `Clone or Download`
-2. 点击`Download ZIP`
+2. 点击 `Download ZIP`
 
 image::https://i.loli.net/2018/03/29/5abcf93fe5f60.png[下载]
 
 ### Release下载
 
-1. 点击`Release`
+1. 点击 `Release`
 2. 选择一个版本下载
 
 image::https://i.loli.net/2018/03/29/5abcfa024d03a.png[下载]
