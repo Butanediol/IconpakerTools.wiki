@@ -29,16 +29,18 @@ image::https://i.loli.net/2018/03/29/5abcfa024d03a.png[下载]
 这个文件仅仅是获取appfilter的，有两种使用方法。
 
 1. 单个获取
-> 在 `config.py` 中设置 `infiniteLoop = False`
-> 运行 `getAppfilter.py`
-> 根据提示，输入你想查找的应用
-> 查找完毕后，代码会输出到本目录的appfilter.xml中
+
+ 在 `config.py` 中设置 `infiniteLoop = False`
+ 运行 `getAppfilter.py`
+ 根据提示，输入你想查找的应用
+ 查找完毕后，代码会输出到本目录的appfilter.xml中
 
 2. 多个获取
-> 在 `config.py` 中设置 `infiniteLoop = True`
-> 运行 'getAppfilter.py'
-> 根据提示，输入你想查找的应用，但这次查询完一个应用之后会继续请求另一个，直到你输入一个 `#`
-> 当你停止查询后，所有代码会保存到本目录的appfilter.xml中
+
+ 在 `config.py` 中设置 `infiniteLoop = True`
+ 运行 'getAppfilter.py'
+ 根据提示，输入你想查找的应用，但这次查询完一个应用之后会继续请求另一个，直到你输入一个 `#`
+ 当你停止查询后，所有代码会保存到本目录的appfilter.xml中
 
 ### index.py
 
